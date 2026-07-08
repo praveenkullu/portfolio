@@ -13,9 +13,6 @@ export function Hero() {
           <p className="text-xl font-bold uppercase tracking-wide sm:text-2xl">
             {profile.title}
           </p>
-          <p className="max-w-xl text-base font-medium leading-relaxed sm:text-lg">
-            {profile.summary}
-          </p>
           <div className="flex flex-wrap gap-4 pt-2">
             <Button href="#projects">View Projects</Button>
             <Button href="#contact" variant="outline">

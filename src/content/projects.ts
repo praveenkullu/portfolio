@@ -9,21 +9,21 @@ export const projects: Project[] = [
   {
     name: "ecom-demo",
     description:
-      "Cloud-native e-commerce demo built as 10 independent microservices, showcasing distributed systems architecture.",
+      "Designed and deployed a distributed, cloud-native microservices architecture, demonstrating system design and architecture decision-making at scale.",
     tech: ["Go", "Microservices", "Cloud-native"],
     repo: "https://github.com/praveenkullu/ecom-demo",
   },
   {
     name: "plot_oracle",
     description:
-      "A decentralised information verification and knowledge marketplace exploring Web3 patterns.",
-    tech: ["Go", "Web3", "Decentralised Systems"],
+      "Co-designed a blockchain-based truth verification protocol on Base L2, implementing 13 production Solidity smart contracts (bond escrow, oracle routing, voting, governance, treasury) validated by 138 Foundry tests, with an optimistic challenge-window dispute mechanism and RBAC across 12+ on-chain roles.",
+    tech: ["Solidity", "Go", "Python", "TypeScript","Base L2", "Foundry", "FastAPI", "Ponder", "Arweave", "USDC Bonds"],
     repo: "https://github.com/praveenkullu/plot_oracle",
   },
   {
     name: "project_RTB_collab",
     description:
-      "Real-time bidding stream processing pipeline with CTR prediction and a 3-layer ad fraud detection ensemble (rules + Isolation Forest + LightGBM), observability via Prometheus/Grafana.",
+      "Production-grade stream processing pipeline for CTR prediction and ad fraud detection, handling high-throughput bid event streams via Kafka + PyFlink windowed feature extraction. Implemented 3-layer fraud detection ensemble, deterministic rules engine, Isolation Forest anomaly detection, supervised LightGBM classifier.",
     tech: [
       "Python",
       "Kafka",
@@ -47,15 +47,15 @@ export const projects: Project[] = [
   {
     name: "Plant AutoBot (esp-aws-iot)",
     description:
-      "Hydroponic farm monitoring bot with real-time alerts and telemetry logging, integrating embedded sensors with AWS IoT.",
+      "Designed and built an embedded monitoring system that captures real-time sensor telemetry (temperature/humidity via DHT22) and triggers alerts. Engineered the firmware-to-cloud telemetry pipeline end-to-end, from sensor wiring through MQTT publishing to persistent logging.",
     tech: ["ESP32", "C", "DHT22", "MQTT", "SQLite", "AWS IoT", "Telegram API"],
     repo: "https://github.com/praveenkullu/esp-aws-iot",
   },
   {
     name: "awsNativeNewsClassifier",
     description:
-      "NLP-based news classifier built on AWS-native cloud services for text classification at scale.",
-    tech: ["Python", "AWS", "NLP"],
+      "Built serverless NLP pipeline integrating AWS Comprehend for article classification; deployed auto-scaling inference via API Gateway + Lambda with S3-backed data ingestion",
+    tech: ["Python", "AWS Lambda", "S3", "Comprehend", "API Gateway"],
     repo: "https://github.com/praveenkullu/awsNativeNewsClassifier",
   },
 ];

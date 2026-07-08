@@ -7,9 +7,9 @@ export type EducationEntry = {
 export const profile = {
   name: "Praveen Kullu",
   initials: "PK",
-  title: "Aspiring Software / Cloud Engineer",
+  title: "Software Engineer | Go, Python, AWS & Kubernetes | Cloud-Native & Distributed Systems | MS CS @ LTU",
   summary:
-    "Aspiring Engineer with a strong foundation in Computer Science, currently pursuing an MS from Lawrence Technological University. Experienced in cross-functional collaboration, data-driven solutions, system performance optimisation, real-time data monitoring, API development, cloud integration, and IoT technologies.",
+    "Software engineer with hands-on embedded systems, cloud, and backend development experience, currently pursuing an MS in Computer Science at Lawrence Technological University. Skilled in C/C++ and Python across embedded and Linux-based platforms, with a track record of building APIs, backend services, and CI/CD automation that bridge hardware and software systems. Eager to contribute to Valeo's Software-Defined Vehicle initiatives through hands-on systems engineering and AI-enhanced automation.",
   location: "Southfield, MI, USA 48034",
   emails: ["pkullu@ltu.edu", "praveen.kullu.79@gmail.com"],
   phone: "+1 (248) 469-3412",

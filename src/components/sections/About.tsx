@@ -27,7 +27,7 @@ export function About() {
         </Card>
       </div>
 
-      <div className="mt-8">
+      {/* <div className="mt-8">
         <h3 className="mb-3 text-lg font-black uppercase tracking-wide">
           MS Coursework
         </h3>
@@ -38,7 +38,7 @@ export function About() {
             </Chip>
           ))}
         </div>
-      </div>
+      </div> */}
     </Section>
   );
 }
