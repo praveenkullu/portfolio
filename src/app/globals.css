@@ -14,6 +14,7 @@
   --accent-blue: #4cc9f0;
   --accent-lime: #a8ff60;
   --accent-orange: #ff8c42;
+  --accent-purple: #c77dff;
 }
 
 @theme inline {
@@ -25,6 +26,7 @@
   --color-accent-blue: var(--accent-blue);
   --color-accent-lime: var(--accent-lime);
   --color-accent-orange: var(--accent-orange);
+  --color-accent-purple: var(--accent-purple);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 
