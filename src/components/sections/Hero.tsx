@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/Button";
-import { Chip } from "@/components/ui/Chip";
 import { profile } from "@/content/profile";
 
 export function Hero() {

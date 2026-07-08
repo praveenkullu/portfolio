@@ -7,23 +7,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "ecom-demo",
+    name: "End-to-End CI/CD Pipeline with Jenkins, Ansible, Docker & Kubernetes",
     description:
-      "Designed and deployed a distributed, cloud-native microservices architecture, demonstrating system design and architecture decision-making at scale.",
-    tech: ["Go", "Microservices", "Cloud-native"],
-    repo: "https://github.com/praveenkullu/ecom-demo",
+      "Architected and deployed fully automated CI/CD infrastructure using Jenkins pipelines triggered on GitHub commits. Engineered Ansible playbooks for containerized build orchestration, Docker image registry management, and Kubernetes cluster deployments on Azure. Automated infrastructure provisioning and continuous delivery, reducing deployment cycles and ensuring infrastructure-as-code reproducibility.",
+    tech: ["Jenkins", "Ansible", "Docker", "Kubernetes", "Azure", "GitHub", "CI/CD"],
+    repo: "https://github.com/praveenkullu/jenkins-ansible-k8s-pipeline",
   },
   {
-    name: "plot_oracle",
+    name: "Real-time Streaming Data Pipeline (Kafka + PyFlink)",
     description:
-      "Co-designed a blockchain-based truth verification protocol on Base L2, implementing 13 production Solidity smart contracts (bond escrow, oracle routing, voting, governance, treasury) validated by 138 Foundry tests, with an optimistic challenge-window dispute mechanism and RBAC across 12+ on-chain roles.",
-    tech: ["Solidity", "Go", "Python", "TypeScript","Base L2", "Foundry", "FastAPI", "Ponder", "Arweave", "USDC Bonds"],
-    repo: "https://github.com/praveenkullu/plot_oracle",
-  },
-  {
-    name: "project_RTB_collab",
-    description:
-      "Production-grade stream processing pipeline for CTR prediction and ad fraud detection, handling high-throughput bid event streams via Kafka + PyFlink windowed feature extraction. Implemented 3-layer fraud detection ensemble, deterministic rules engine, Isolation Forest anomaly detection, supervised LightGBM classifier.",
+      "Production-grade stream processing pipeline for CTR prediction and ad fraud detection, handling high-throughput bid event streams via Kafka + PyFlink windowed feature extraction. Implemented 3-layer fraud detection ensemble combining deterministic rules engine, Isolation Forest anomaly detection, and supervised LightGBM classifier for real-time inference.",
     tech: [
       "Python",
       "Kafka",
@@ -38,24 +31,24 @@ export const projects: Project[] = [
     repo: "https://github.com/praveenkullu/project_RTB_collab",
   },
   {
-    name: "buckwheat",
+    name: "Plant AutoBot – IoT Data Ingestion & Telemetry Pipeline",
     description:
-      "A modern Android budget management app built with Kotlin and Jetpack Compose.",
-    tech: ["Kotlin", "Jetpack Compose", "Android"],
-    repo: "https://github.com/praveenkullu/buckwheat",
-  },
-  {
-    name: "Plant AutoBot (esp-aws-iot)",
-    description:
-      "Designed and built an embedded monitoring system that captures real-time sensor telemetry (temperature/humidity via DHT22) and triggers alerts. Engineered the firmware-to-cloud telemetry pipeline end-to-end, from sensor wiring through MQTT publishing to persistent logging.",
-    tech: ["ESP32", "C", "DHT22", "MQTT", "SQLite", "AWS IoT", "Telegram API"],
+      "Designed and engineered end-to-end IoT data ingestion system monitoring hydroponic farm parameters (temperature, humidity, nutrient levels). Built firmware on ESP32 microcontroller with DHT22 sensors, MQTT broker for real-time telemetry streaming, and persistent SQLite storage for time-series data analysis. Integrated Telegram API for real-time alerts and notifications.",
+    tech: ["ESP32", "C", "DHT22", "MQTT", "SQLite", "AWS IoT", "Telegram API", "IoT"],
     repo: "https://github.com/praveenkullu/esp-aws-iot",
   },
   {
-    name: "awsNativeNewsClassifier",
+    name: "AWS Cloud Migration – IoT Telemetry Pipeline",
     description:
-      "Built serverless NLP pipeline integrating AWS Comprehend for article classification; deployed auto-scaling inference via API Gateway + Lambda with S3-backed data ingestion",
-    tech: ["Python", "AWS Lambda", "S3", "Comprehend", "API Gateway"],
-    repo: "https://github.com/praveenkullu/awsNativeNewsClassifier",
+      "Led cloud-native migration of legacy on-premises IoT backend to AWS, designing event-driven architecture using AWS IoT Core, Lambda, and DynamoDB. Implemented CloudWatch monitoring, metrics collection, and alerting for stream processing optimization. Reduced cloud operational costs by 40% through strategic architecture redesign and infrastructure optimization.",
+    tech: ["AWS IoT Core", "Lambda", "DynamoDB", "CloudWatch", "Python", "Event-driven Architecture"],
+    repo: "https://github.com/praveenkullu",
+  },
+  {
+    name: "High-Throughput Network Simulation & Stress Testing Framework",
+    description:
+      "Developed Go-based network simulation and data-throughput testing frameworks leveraging goroutines to emulate thousands of concurrent, high-volume data streams. Validated infrastructure reliability under extreme load conditions and accelerated firmware development and test cycles by 20% through automated stress testing.",
+    tech: ["Go", "Goroutines", "Network Testing", "Load Testing", "Docker"],
+    repo: "https://github.com/praveenkullu",
   },
 ];

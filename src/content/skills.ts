@@ -5,33 +5,35 @@ export type SkillGroup = {
 
 export const skills: SkillGroup[] = [
   {
-    category: "Languages",
+    category: "Big Data & Streaming",
+    items: ["Apache Spark", "Kafka", "Apache Flink", "PyFlink", "Hadoop", "Hive", "Airflow", "Databricks", "Event-driven Architecture", "Real-time Pipelines"],
+  },
+  {
+    category: "Languages & Databases",
     items: [
-      "Java",
       "Python",
-      "C#",
-      "C++",
-      "JavaScript",
-      "TypeScript",
-      "HTML5",
-      "CSS3",
-      "PostgreSQL",
+      "Java",
       "Go",
-      "Kotlin",
-      "Shell",
+      "C++",
+      "C#",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "DynamoDB",
+      "SQLite",
     ],
   },
   {
-    category: "Frameworks & Tech",
-    items: ["Angular", "React", "Linux", "API Development", "Hadoop", "Apache Spark", "Hive", "Kafka", "Airflow", "Databricks"],
+    category: "Cloud & Infrastructure",
+    items: ["AWS", "AWS IoT Core", "AWS Lambda", "Azure", "Databricks", "Docker", "Kubernetes", "Ansible", "CI/CD", "Jenkins"],
   },
   {
-    category: "Cloud / DevOps",
-    items: ["AWS", "Azure", "Azure Insight", "Kubernetes", "CI/CD", "Ansible", "Docker"],
+    category: "Frameworks & Tools",
+    items: ["React", "Angular", "FastAPI", "MQTT", "RabbitMQ", "EMQX", "Linux", "API Development"],
   },
   {
     category: "Dev Tools",
-    items: ["Git", "Jira", "Visual Studio", "Confluence"],
+    items: ["Git", "GitHub", "Jira", "Confluence", "Visual Studio", "Docker"],
   },
   {
     category: "Certifications",

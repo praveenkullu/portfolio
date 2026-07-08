@@ -1,5 +1,4 @@
 import { Card } from "@/components/ui/Card";
-import { Chip } from "@/components/ui/Chip";
 import { Section } from "@/components/ui/Section";
 import { profile } from "@/content/profile";
 

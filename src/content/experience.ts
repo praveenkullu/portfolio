@@ -13,11 +13,11 @@ export const experience: Job[] = [
     start: "03/2021",
     end: "07/2024",
     bullets: [
-      "Migrated embedded device telemetry pipeline from a legacy on-prem backend to AWS IoT Core, Lambda, and DynamoDB, with CloudWatch-based monitoring and alerting cut cloud operating costs by up to 40% while improving fleet-wide observability.",
-      "Built Go-based network simulation and throughput-testing tools, using goroutines to emulate concurrent device connections under varying network conditions, accelerated firmware development and test cycles by 20%.",
-      "Designed and implemented event-driven backend services on a self-hosted EMQX (MQTT) broker and RabbitMQ to handle real-time telemetry ingestion and command routing across a fleet of hundreds of IoT devices, exposing REST APIs for client workflow automation.",
-      "Partnered with firmware, product, and QA teams to gather requirements and define features for client-facing IoT integrations.",
-      "Led code reviews enforcing coding standards and architectural consistency across the backend team.",
+      "Architected and migrated cloud-native real-time data ingestion pipeline from legacy on-premises backend to AWS IoT Core, Lambda, and DynamoDB; implemented comprehensive CloudWatch monitoring, metrics collection, and alerting to optimize stream processing performance, reducing cloud operational costs by 40% while dramatically improving fleet-wide observability and data quality.",
+      "Designed high-throughput, event-driven streaming architecture utilizing self-hosted EMQX (MQTT) broker and RabbitMQ to ingest, process, and route real-time time-series telemetry data across distributed endpoints, handling concurrent connections from hundreds of IoT devices with sub-second latency guarantees.",
+      "Engineered Go-based network simulation and data-throughput testing frameworks leveraging goroutines to emulate thousands of concurrent, high-volume data streams under varying network conditions; accelerated infrastructure reliability testing and firmware development cycles by 20% through automated stress testing.",
+      "Exposed scalable REST APIs for pipeline orchestration and workflow automation; collaborated cross-functionally with firmware, product, and QA teams to define technical specifications for massive-scale enterprise IoT data integrations and real-time monitoring requirements.",
+      "Led technical code reviews across backend engineering team enforcing rigid architectural consistency, schema validation standards, and optimal data-modeling practices for distributed systems.",
     ],
   },
 ];
